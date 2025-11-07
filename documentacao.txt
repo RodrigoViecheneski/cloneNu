@@ -1,0 +1,23 @@
+instalação
+npx expo install react-native-reanimated tailwindcss
+
+npx expo install nativewind@4
+
+Configuração
+
+Inicializar o tailwindcss
+
+npx tailwindcss init
+cria arquivo tailwind.conf.js
+
+cria na raiz arquivo global.css
+insere as devidas importações.
+npx expo customize babel.config.js
+'nativewind/babel'
+npx expo customize metro.config.js
+    const {withNativeWind} = require('nativewind/metro');
+    module.exports = withNativeWind(config, { input: './global.css' });
+
+
+instalar a biblioteca de icones:
+    npm i @expo/vector-icons

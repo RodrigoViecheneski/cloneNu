@@ -1,0 +1,15 @@
+import { ReactNode } from "react";
+import { Pressable } from "react-native";
+
+type Props = {
+    children: ReactNode;
+    onPress: () => void;
+}
+
+export const ButtonGeneral = ({onPress, children}: Props) => {
+    return (
+        <Pressable onPress={onPress} className="p-5 bg-gray-100 rounded-xl">
+            {children}
+        </Pressable>
+    );
+}
